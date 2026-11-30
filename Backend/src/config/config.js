@@ -31,6 +31,9 @@ if (!process.env.RAZORPAY_KEY_SECRET) {
 if (!process.env.FRONTEND_URL) {
   throw new Error("FRONTEND_URL is not defined in the environment variables");
 }
+if (!process.env.BACKEND_URL) {
+  throw new Error("BACKEND_URL is not defined in the environment variables");
+}
 
 export const config = {
    MONGOOSE_URI: process.env.MONGOOSE_URI,

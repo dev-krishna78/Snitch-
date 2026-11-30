@@ -1,7 +1,7 @@
 
 const ContinueWithGoogle = () => {
     return (
-        <a href={`${import.meta.env.VITE_API_URL}/api/auth/google`}
+        <a href={`${import.meta.env.VITE_API_URI}/api/auth/google`}
             className="flex items-center justify-center w-full bg-transparent border border-[#E8E2D9] px-4 py-3 text-sm font-medium text-[#7A6E63] hover:border-[#C9A96E] hover:text-[#1b1c1a] transition-all duration-300 focus:outline-none focus:ring-1 focus:ring-[#C9A96E] focus:ring-offset-2 focus:ring-offset-[#fbf9f6]"
             style={{ fontFamily: "'Inter', sans-serif", letterSpacing: '0.04em' }}
         >
