@@ -2,7 +2,7 @@ import { Router } from "express";
 import { validateRegisterUser , validateLoginUser} from "../validators/auth.validator.js";
 import {getMe,googleCallback,register, login} from "../controllers/auth.controller.js"
 import  passport  from "passport"
-import { config } from "dotenv";
+import { config } from "../config/config.js";
 import { authenticateUser } from "../middleware/auth.middleware.js";
 
 
